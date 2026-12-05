@@ -1,0 +1,13 @@
+{
+  "name": "devops-app",
+  "version": "0.1.0",
+  "description": "แอปตั้งต้นของรายวิชา 10306343 DevOps",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
